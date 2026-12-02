@@ -1,0 +1,20 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Sensitive credentials
+credentials.json
+service-account.json
+secrets/
+*.pem
+*.key
+
+# Logs
+*.log
+logs/
+
+# Local files
+.DS_Store
+Thumbs.db
+.vscode/
